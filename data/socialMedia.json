@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "name": "ლ𝔾𝕠𝕞𝕓𝕒𝕝𝕐𝕿ლ",
+    "description": "Mapas 3D Premium para GTA Roleplay",
+    "focus": "Desarrollo de mapas para roleplay enfocado en Guayaquil"
+  },
+  "socialMedia": [
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@gombalyt",
+      "icon": "youtube-icon.svg",
+      "color": "#FF0000"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/gombalyt",
+      "icon": "instagram",
+      "color": "#E4405F"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@gombalyt",
+      "icon": "tiktok",
+      "color": "#000000"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://twitter.com/gombalyt",
+      "icon": "twitter",
+      "color": "#1DA1F2"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://cdn.discordapp.com/media/v1/collectibles-shop/1341506443647385601/static",
+      "icon": "spotify-icon.svg",
+      "color": "#1DB954"
+    },
+    {
+      "name": "Steam",
+      "url": "https://steamcommunity.com/profiles/76561199484270481",
+      "icon": "steam.svg",
+      "color": "#171A21"
+    }
+  ],
+  "discord": {
+    "name": "Servidor Discord",
+    "url": "https://discord.gg/gombalyt",
+    "description": "Únete a nuestra comunidad de desarrollo GTA"
+  },
+  "contact": {
+    "email": "contact@gombalyt.com",
+    "whatsapp": "https://wa.me/593XXXXXXXXX"
+  }
+}
